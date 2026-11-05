@@ -31,6 +31,11 @@ vim.keymap.set("v", "<C-y>", "\"+y", {})
 vim.keymap.set({"n", "v"}, "<C-p>", "\"+p", {})
 vim.keymap.set("n", "<C-P>", "\"+P", {})
 vim.keymap.set("n", "<C-t>", ":vsplit<CR>:terminal<CR>i", {})
+vim.keymap.set("n", "<C-h>", "<C-w><C-h>", {})
+vim.keymap.set("n", "<C-j>", "<C-w><C-j>", {})
+vim.keymap.set("n", "<C-k>", "<C-w><C-k>", {})
+vim.keymap.set("n", "<C-l>", "<C-w><C-l>", {})
+vim.keymap.set("n", "<C-;>", ":noh<CR>", {})
 
 -- Change movements (jk) to their "go" version
 vim.keymap.set({"n", "v"}, "j", "gj", {})

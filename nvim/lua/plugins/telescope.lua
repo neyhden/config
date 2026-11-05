@@ -6,6 +6,7 @@ return {
 			local builtin = require("telescope.builtin")
 			vim.keymap.set("n", "T", ":Telescope<CR>", { desc = "Telescope" })
 			vim.keymap.set("n", "<C-f>", builtin.find_files, {})
+			vim.keymap.set("n", "<C-g>", builtin.live_grep, {})
 			vim.keymap.set("n", "tb", ":Telescope buffers<CR>", { desc = "Telescope buffers" })
 			vim.keymap.set("n", "tr", ":Telescope resume<CR>", { desc = "Telescope resume" })
 			require('telescope').setup{
