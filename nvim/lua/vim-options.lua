@@ -1,17 +1,16 @@
 local tabsize=4
-local tab2=2
-local tab4=4
 
 vim.cmd("set noexpandtab")
 vim.cmd("set tabstop=" .. tabsize)
 vim.cmd("set softtabstop=" .. tabsize)
 vim.cmd("set shiftwidth=" .. tabsize)
+vim.cmd("set cinoptions="..tabsize)
+vim.cmd("set indentexpr=")
+vim.cmd("set lcs=tab:<->,trail:·")
 vim.cmd("set noswapfile")
 vim.cmd("set number")
 vim.cmd("set cindent")
-vim.cmd("set cinoptions="..tabsize)
 vim.cmd("set fillchars=eob:\\ ")
-vim.cmd("set lcs=tab:<->,trail:·")
 vim.cmd("set nowritebackup")
 vim.cmd("set ignorecase")
 vim.cmd("set smartcase")
@@ -70,5 +69,5 @@ autocmd('Filetype', {
 autocmd('Filetype', {
     group = 'setIndent',
     pattern = { 'xml' },
-    command = 'setlocal shiftwidth='..tab4..' tabstop='..tab4..' softtabstop='..tab4..' cinoptions='..tab4
+    command = 'setlocal shiftwidth='..tabsize..' tabstop='..tabsize..' softtabstop='..tabsize..' cinoptions='..tabsize
 })
