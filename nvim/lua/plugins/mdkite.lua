@@ -9,7 +9,7 @@ return {
 		vim.keymap.set("n", "mdf", ":MdKite stop<CR>", { desc = "Finish Markdown preview" })
 		vim.keymap.set("n", "mdr", ":MdKite refresh<CR>", { desc = "Refresh Markdown preview" })
 		require("mdkite").setup({
-			instance_mode = "takeover",           -- "takeover" or "multi" (see below)
+			instance_mode = "multi",           -- "takeover" or "multi" (see below)
 			port = 0,                             -- 0 = auto (8421 for takeover, OS-assigned for multi)
 			host = "127.0.0.1",                   -- bind address; "0.0.0.0" for network access (see Remote access)
 			open_browser = true,                  -- auto-open browser on start

@@ -1,6 +1,5 @@
 local tabsize=4
 
-vim.cmd("set noexpandtab")
 vim.cmd("set tabstop=" .. tabsize)
 vim.cmd("set softtabstop=" .. tabsize)
 vim.cmd("set shiftwidth=" .. tabsize)
@@ -14,6 +13,7 @@ vim.cmd("set fillchars=eob:\\ ")
 vim.cmd("set nowritebackup")
 vim.cmd("set ignorecase")
 vim.cmd("set smartcase")
+vim.cmd("set noexpandtab")
 vim.cmd("tnoremap <Esc> <C-\\><C-n>")
 
 vim.g.mapleader = " "
